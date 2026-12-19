@@ -1,7 +1,13 @@
 categories:
 - productivity
 icon_url: https://media.sys.truenas.net/apps/travelbuff/icons/icon.png
-screenshots: []
+screenshots:
+- https://github.com/abhishekkharvadi/TravelBuff/blob/main/public/hero-atlas.png?raw=true
+- https://github.com/abhishekkharvadi/TravelBuff/blob/main/public/hero-home.png?raw=true
+- https://github.com/abhishekkharvadi/TravelBuff/blob/main/public/hero-planner.png?raw=true
+- https://github.com/abhishekkharvadi/TravelBuff/blob/main/public/8.4b.png?raw=true
+- https://github.com/abhishekkharvadi/TravelBuff/blob/main/public/feature-library.png?raw=true
+- https://github.com/abhishekkharvadi/TravelBuff/blob/main/public/feature-tripmode.png?raw=true
 tags:
 - travel
 - planner
